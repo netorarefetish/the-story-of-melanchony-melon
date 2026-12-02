@@ -3,7 +3,7 @@ local tits = {}
 tits.__index = tits
 
 function tits.new()
-	return settable({ _l = {} }, tits)
+	return setmetatable({ _l = {} }, tits)
 end
 
 function tits:Connect(f)
@@ -34,11 +34,11 @@ end
 
 function tits:Destroy()
 	self._l = nil
-	settable(self, nil)
+	setmetatable(self, nil)
 end
 
 return tits
 
--- settable(meta,table) test
+-- setmetatable(meta,table) test
 -- !! There has been a issue and this is like 1 quarter of my game codes and i'm unsure why it broke also im fucking bored this is also a modulescript so yeah
 -- Also i'm just writing and pasting my shittyscripts here just to fill my github repo's https://soundcloud.com/restless-otaku/18-english-version? Ohhhhhhhhhhhhhhhhhhhhhhhhhhh i love anime girls ooooooooh
